@@ -38,12 +38,12 @@ Course Category,Web Development,Category Popularity Index,101.28,index (100=avg)
 Course Category,Business,Enrollments,833.0,enrollments,REAL
 Course Category,Business,Enrollment Share,8.33,%,REAL
 Course Category,Business,Category Popularity Index,99.96,index (100=avg),REAL
-Course Category,Artificial Intelligence,Enrollments,829.0,enrollments,REAL
-Course Category,Artificial Intelligence,Enrollment Share,8.29,%,REAL
-Course Category,Artificial Intelligence,Category Popularity Index,99.48,index (100=avg),REAL
 Course Category,Project Management,Enrollments,829.0,enrollments,REAL
 Course Category,Project Management,Enrollment Share,8.29,%,REAL
 Course Category,Project Management,Category Popularity Index,99.48,index (100=avg),REAL
+Course Category,Artificial Intelligence,Enrollments,829.0,enrollments,REAL
+Course Category,Artificial Intelligence,Enrollment Share,8.29,%,REAL
+Course Category,Artificial Intelligence,Category Popularity Index,99.48,index (100=avg),REAL
 Course Category,Design,Enrollments,827.0,enrollments,REAL
 Course Category,Design,Enrollment Share,8.27,%,REAL
 Course Category,Design,Category Popularity Index,99.24,index (100=avg),REAL
