@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "data_source": "REAL",
+  "users_stats": {
+    "initial_rows": 3000,
+    "cleaned_rows": 3000,
+    "duplicate_user_ids_removed": 0,
+    "invalid_ages": 0
+  },
+  "courses_stats": {
+    "initial_rows": 60,
+    "cleaned_rows": 60,
+    "duplicate_course_ids_removed": 0
+  },
+  "transactions_stats": {
+    "initial_rows": 10000,
+    "cleaned_rows": 10000,
+    "duplicate_transaction_ids_removed": 0,
+    "invalid_transaction_dates": 0
+  },
+  "referential_integrity": {
+    "total_transactions": 10000,
+    "valid_joined_enrollments": 10000,
+    "orphan_user_transactions": 0,
+    "orphan_course_transactions": 0,
+    "unique_orphan_user_ids_count": 0,
+    "unique_orphan_course_ids_count": 0,
+    "total_registered_users": 3000,
+    "active_enrolled_users": 3000,
+    "unenrolled_users": 0
+  }
+}

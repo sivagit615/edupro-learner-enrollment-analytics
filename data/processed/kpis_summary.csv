@@ -1,0 +1,80 @@
+MetricGroup,Segment,MetricName,MetricValue,Unit,DataSource
+Overview,All,Total Registered Learners,3000.0,learners,REAL
+Overview,All,Active Enrolled Learners,3000.0,learners,REAL
+Overview,All,Learner Activation Rate,100.0,%,REAL
+Overview,All,Total Enrollments,10000.0,enrollments,REAL
+Overview,All,Total Catalog Courses,60.0,courses,REAL
+Overview,All,Unique Courses Enrolled,60.0,courses,REAL
+Overview,All,Avg Courses per Active Learner,3.3333,courses/learner,REAL
+Overview,All,Avg Courses per Registered Learner,3.3333,courses/learner,REAL
+Age Group,<18,Enrollments,1469.0,enrollments,REAL
+Age Group,<18,Enrollment Share,14.69,%,REAL
+Age Group,<18,Registered Learners,433.0,learners,REAL
+Age Group,18–25,Enrollments,3732.0,enrollments,REAL
+Age Group,18–25,Enrollment Share,37.32,%,REAL
+Age Group,18–25,Registered Learners,1121.0,learners,REAL
+Age Group,26–35,Enrollments,4799.0,enrollments,REAL
+Age Group,26–35,Enrollment Share,47.99,%,REAL
+Age Group,26–35,Registered Learners,1446.0,learners,REAL
+Age Group,36–45,Enrollments,0.0,enrollments,REAL
+Age Group,36–45,Enrollment Share,0.0,%,REAL
+Age Group,36–45,Registered Learners,0.0,learners,REAL
+Age Group,45+,Enrollments,0.0,enrollments,REAL
+Age Group,45+,Enrollment Share,0.0,%,REAL
+Age Group,45+,Registered Learners,0.0,learners,REAL
+Gender,Female,Enrollments,5078.0,enrollments,REAL
+Gender,Female,Gender Participation Share,50.78,%,REAL
+Gender,Male,Enrollments,4922.0,enrollments,REAL
+Gender,Male,Gender Participation Share,49.22,%,REAL
+Course Category,Data Science,Enrollments,916.0,enrollments,REAL
+Course Category,Data Science,Enrollment Share,9.16,%,REAL
+Course Category,Data Science,Category Popularity Index,109.92,index (100=avg),REAL
+Course Category,Finance,Enrollments,864.0,enrollments,REAL
+Course Category,Finance,Enrollment Share,8.64,%,REAL
+Course Category,Finance,Category Popularity Index,103.68,index (100=avg),REAL
+Course Category,Web Development,Enrollments,844.0,enrollments,REAL
+Course Category,Web Development,Enrollment Share,8.44,%,REAL
+Course Category,Web Development,Category Popularity Index,101.28,index (100=avg),REAL
+Course Category,Business,Enrollments,833.0,enrollments,REAL
+Course Category,Business,Enrollment Share,8.33,%,REAL
+Course Category,Business,Category Popularity Index,99.96,index (100=avg),REAL
+Course Category,Artificial Intelligence,Enrollments,829.0,enrollments,REAL
+Course Category,Artificial Intelligence,Enrollment Share,8.29,%,REAL
+Course Category,Artificial Intelligence,Category Popularity Index,99.48,index (100=avg),REAL
+Course Category,Project Management,Enrollments,829.0,enrollments,REAL
+Course Category,Project Management,Enrollment Share,8.29,%,REAL
+Course Category,Project Management,Category Popularity Index,99.48,index (100=avg),REAL
+Course Category,Design,Enrollments,827.0,enrollments,REAL
+Course Category,Design,Enrollment Share,8.27,%,REAL
+Course Category,Design,Category Popularity Index,99.24,index (100=avg),REAL
+Course Category,Cybersecurity,Enrollments,819.0,enrollments,REAL
+Course Category,Cybersecurity,Enrollment Share,8.19,%,REAL
+Course Category,Cybersecurity,Category Popularity Index,98.28,index (100=avg),REAL
+Course Category,Machine Learning,Enrollments,819.0,enrollments,REAL
+Course Category,Machine Learning,Enrollment Share,8.19,%,REAL
+Course Category,Machine Learning,Category Popularity Index,98.28,index (100=avg),REAL
+Course Category,Digital Marketing,Enrollments,808.0,enrollments,REAL
+Course Category,Digital Marketing,Enrollment Share,8.08,%,REAL
+Course Category,Digital Marketing,Category Popularity Index,96.96,index (100=avg),REAL
+Course Category,Marketing,Enrollments,806.0,enrollments,REAL
+Course Category,Marketing,Enrollment Share,8.06,%,REAL
+Course Category,Marketing,Category Popularity Index,96.72,index (100=avg),REAL
+Course Category,Programming,Enrollments,806.0,enrollments,REAL
+Course Category,Programming,Enrollment Share,8.06,%,REAL
+Course Category,Programming,Category Popularity Index,96.72,index (100=avg),REAL
+Course Level,Beginner,Enrollments,3573.0,enrollments,REAL
+Course Level,Beginner,Level Preference Share,35.73,%,REAL
+Course Level,Advanced,Enrollments,3475.0,enrollments,REAL
+Course Level,Advanced,Level Preference Share,34.75,%,REAL
+Course Level,Intermediate,Enrollments,2952.0,enrollments,REAL
+Course Level,Intermediate,Level Preference Share,29.52,%,REAL
+Course Type,Free,Enrollments,6403.0,enrollments,REAL
+Course Type,Free,Course Type Share,64.03,%,REAL
+Course Type,Paid,Enrollments,3597.0,enrollments,REAL
+Course Type,Paid,Course Type Share,35.97,%,REAL
+User Concentration,1 Course,Active Learners,1620.0,learners,REAL
+User Concentration,2–3 Courses,Active Learners,798.0,learners,REAL
+User Concentration,4+ Courses,Active Learners,582.0,learners,REAL
+User Concentration,Top 10% Active Learners,Enrollment Share,42.34,%,REAL
+Data Integrity,Transactions,Orphan UserID Count,0.0,rows,REAL
+Data Integrity,Transactions,Orphan CourseID Count,0.0,rows,REAL
